@@ -1,0 +1,2 @@
+scenario,duration_days,raw_count,clean_count,rejected_count,duplicate_count,clean_rate,total_chunks,total_batches,extract_sec,transform_sec,load_sec,total_duration_sec,throughput_records_sec,start_memory_mb,peak_memory_mb,memory_increase_mb,raw_file_size_mb,parquet_size_mb,database_size_mb,database_duplicates
+365_days,365,139758,132582,7176,0,94.865,53,266,113.776,32.714,20.571,167.061,836.567,1444.13,2017.1,572.97,170.09,8.572,70.297,0

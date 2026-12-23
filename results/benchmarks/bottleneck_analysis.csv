@@ -1,0 +1,4 @@
+stage,duration_12_sec,percentage_12,duration_365_sec,percentage_365
+Extract,5.166,26.66,113.776,68.1
+Transform,12.249,63.21,32.714,19.58
+Load,1.963,10.13,20.571,12.31
