@@ -1,0 +1,2 @@
+total_events,unique_events,total_regions,total_days,earliest_event,latest_event,avg_magnitude,max_magnitude,avg_depth_km,max_depth_km,tsunami_flag_events,events_with_alert
+132582,132582,298,365,2025-12-13 00:02:25.700,2026-12-12 23:50:08.240,1.887,7.8,24.424,683.578,82,881

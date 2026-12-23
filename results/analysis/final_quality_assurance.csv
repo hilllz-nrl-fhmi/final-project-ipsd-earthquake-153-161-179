@@ -1,0 +1,16 @@
+test,status
+Annual fact records,PASS
+Unique event IDs,PASS
+Annual coverage,PASS
+Geographical coverage,PASS
+Magnitude aggregation,PASS
+Depth aggregation,PASS
+Monthly aggregation,PASS
+Hourly aggregation,PASS
+Region aggregation,PASS
+Cross-dimensional aggregation,PASS
+Tsunami flag consistency,PASS
+Mandatory attribute completeness,PASS
+Audit clean count,PASS
+Audit record reconciliation,PASS
+Annual pipeline status,PASS
