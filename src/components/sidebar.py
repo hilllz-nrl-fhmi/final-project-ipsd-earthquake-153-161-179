@@ -35,6 +35,9 @@ def render_sidebar_footer() -> None:
     <div class="qs-source">
         <strong>USGS Earthquake Catalog</strong><br>
         Snapshot hasil ETL · Waktu UTC<br>
-        IPSD &nbsp;·&nbsp; Kelompok 153, 161, 179
+        <strong>by:</strong><br>
+        Imam Ahmad Fauzi (153)<br>
+        Irfan Yudhistira (161)<br>
+        Hilal Nurul Fahmi (179)
     </div>
     """)
