@@ -1,0 +1,4 @@
+depth_category,total_events,tsunami_count,tsunami_percentage,avg_significance
+Shallow,120422,71,0.059,70.694
+Intermediate,11010,8,0.0727,143.581
+Deep,1150,3,0.2609,296.794

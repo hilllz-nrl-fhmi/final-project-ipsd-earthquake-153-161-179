@@ -1,0 +1,5 @@
+magnitude_category,total_events,percentage,avg_magnitude,max_magnitude,avg_depth_km,tsunami_count
+Minor,116230,87.667,1.517,3.99,16.765,4
+Light,14333,10.811,4.409,4.98,83.101,27
+Moderate,1878,1.416,5.227,5.96,45.97,27
+Strong,141,0.106,6.387,7.8,86.231,24

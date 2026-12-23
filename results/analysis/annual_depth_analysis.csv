@@ -1,0 +1,4 @@
+depth_category,total_events,percentage,avg_depth_km,avg_magnitude,max_magnitude,avg_significance,known_tsunami_status,tsunami_count,tsunami_percentage
+Shallow,120422,90.828,11.705,1.78,7.8,70.694,120422,71,0.059
+Intermediate,11010,8.304,112.576,2.8,7.5,143.581,11010,8,0.0727
+Deep,1150,0.867,512.305,4.377,7.1,296.794,1150,3,0.2609
