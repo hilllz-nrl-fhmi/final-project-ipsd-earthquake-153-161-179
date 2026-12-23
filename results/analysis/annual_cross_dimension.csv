@@ -1,0 +1,383 @@
+region,depth_category,total_events,avg_magnitude,max_magnitude,avg_significance,known_tsunami_status,tsunami_count,tsunami_percentage
+CA,Shallow,40823,1.049,5.59,22.764,40823,12,0.0294
+Alaska,Shallow,33766,1.933,7.4,68.752,33766,40,0.1185
+Texas,Shallow,9116,1.377,5.0,34.691,9116,0,0.0
+Alaska,Intermediate,7416,2.036,6.5,68.37,7416,5,0.0674
+Hawaii,Shallow,5125,1.846,5.96,55.489,5125,0,0.0
+Utah,Shallow,3728,1.294,3.96,29.828,3728,0,0.0
+New Mexico,Shallow,2939,1.759,4.4,52.369,2939,0,0.0
+Nevada,Shallow,2394,1.934,5.68,63.592,2394,0,0.0
+Washington,Shallow,2258,0.938,4.16,19.426,2258,0,0.0
+Oklahoma,Shallow,2192,1.302,3.6,29.683,2192,0,0.0
+Puerto Rico,Shallow,2051,2.389,5.1,92.811,2051,1,0.0488
+Indonesia,Shallow,1744,4.543,7.8,319.883,1744,0,0.0
+Montana,Shallow,1303,0.962,4.2,20.728,1303,0,0.0
+Philippines,Shallow,915,4.587,7.8,327.025,915,2,0.2186
+Japan,Shallow,876,4.516,7.4,317.221,876,1,0.1142
+Russia,Shallow,830,4.5,6.6,313.688,830,0,0.0
+U.S. Virgin Islands,Shallow,547,3.253,4.9,164.949,547,0,0.0
+Vanuatu,Shallow,469,4.686,6.8,340.554,469,3,0.6397
+MX,Shallow,427,1.906,4.89,62.468,427,1,0.2342
+Mexico,Shallow,417,4.353,7.3,297.916,417,1,0.2398
+China,Shallow,375,4.534,7.0,326.024,375,0,0.0
+Indonesia,Intermediate,371,4.446,6.9,306.191,371,0,0.0
+Wyoming,Shallow,359,1.194,4.65,31.521,359,0,0.0
+Oregon,Shallow,356,1.811,5.7,66.685,356,0,0.0
+Papua New Guinea,Shallow,353,4.604,6.4,328.329,353,0,0.0
+south of the Fiji Islands,Deep,300,4.418,6.0,301.547,300,0,0.0
+Chile,Intermediate,277,4.358,6.9,294.213,277,0,0.0
+Chile,Shallow,266,4.35,6.2,295.177,266,0,0.0
+Philippines,Intermediate,266,4.48,6.5,310.756,266,0,0.0
+Papua New Guinea,Intermediate,258,4.477,6.5,310.806,258,0,0.0
+Idaho,Shallow,250,1.58,3.81,45.972,250,0,0.0
+Colorado,Shallow,237,1.812,4.1,57.523,237,0,0.0
+Greece,Shallow,228,4.36,5.7,295.206,228,0,0.0
+Tonga,Shallow,224,4.725,6.3,345.996,224,0,0.0
+Canada,Shallow,223,2.213,5.6,98.166,223,3,1.3453
+Russia,Intermediate,204,4.427,6.9,303.74,204,1,0.4902
+Panama,Shallow,200,4.644,7.7,341.695,200,1,0.5
+Fiji,Deep,198,4.324,5.7,288.854,198,0,0.0
+Tonga,Intermediate,197,4.505,7.5,314.787,197,0,0.0
+Fiji region,Deep,188,4.4,6.4,300.511,188,0,0.0
+Tennessee,Shallow,187,1.775,3.09,50.898,187,0,0.0
+Argentina,Intermediate,182,4.389,5.6,297.654,182,0,0.0
+Iran,Shallow,175,4.324,5.3,288.846,175,0,0.0
+South Sandwich Islands region,Shallow,174,4.697,6.4,341.471,174,0,0.0
+New Caledonia,Shallow,170,4.611,6.7,329.006,170,0,0.0
+New Zealand,Shallow,165,4.562,5.9,323.8,165,0,0.0
+Vanuatu,Intermediate,165,4.565,7.3,323.77,165,0,0.0
+Solomon Islands,Shallow,163,4.646,6.4,334.675,163,1,0.6135
+south of the Kermadec Islands,Shallow,161,4.642,6.0,333.366,161,0,0.0
+California,Shallow,156,2.029,4.4,69.603,156,0,0.0
+Japan,Intermediate,156,4.396,5.9,299.571,156,0,0.0
+Japan region,Shallow,150,4.577,6.1,324.113,150,0,0.0
+Missouri,Shallow,145,1.792,4.0,55.055,145,0,0.0
+Mid-Indian Ridge,Shallow,132,4.623,5.4,329.879,132,0,0.0
+Dominican Republic,Shallow,124,3.374,4.3,176.952,124,0,0.0
+Afghanistan,Intermediate,121,4.356,6.1,294.438,121,0,0.0
+Kermadec Islands region,Shallow,121,4.688,5.9,340.281,121,0,0.0
+Dominican Republic,Intermediate,110,3.678,5.0,211.455,110,0,0.0
+Peru,Shallow,110,4.588,6.2,329.918,110,0,0.0
+Timor Leste,Intermediate,110,4.455,6.8,308.036,110,0,0.0
+Tonga,Deep,106,4.325,5.2,288.443,106,0,0.0
+Northern Mariana Islands,Intermediate,105,4.27,5.6,282.4,105,0,0.0
+Peru,Intermediate,101,4.519,6.7,319.327,101,1,0.9901
+southern Mid-Atlantic Ridge,Shallow,93,4.783,5.9,353.624,93,0,0.0
+Puerto Rico,Intermediate,87,3.166,4.16,155.736,87,0,0.0
+India,Shallow,81,4.506,5.3,316.42,81,0,0.0
+Taiwan,Shallow,78,4.44,6.6,309.897,78,1,1.2821
+South Sandwich Islands region,Intermediate,76,4.788,6.2,354.882,76,0,0.0
+Guam,Shallow,74,4.577,5.8,324.324,74,0,0.0
+northern Mid-Atlantic Ridge,Shallow,74,4.769,6.6,352.473,74,1,1.3514
+Colombia,Intermediate,72,4.463,7.4,338.417,72,0,0.0
+Reykjanes Ridge,Shallow,71,4.611,5.5,328.873,71,0,0.0
+Colombia,Shallow,69,4.441,5.4,305.464,69,0,0.0
+Guatemala,Shallow,69,4.322,5.5,289.29,69,0,0.0
+Turkey,Shallow,66,4.429,5.4,304.5,66,0,0.0
+Pakistan,Shallow,64,4.478,5.7,313.453,64,0,0.0
+Guam,Intermediate,61,4.361,5.4,295.164,61,0,0.0
+Solomon Islands,Intermediate,60,4.428,5.2,302.733,60,0,0.0
+Louisiana,Shallow,59,2.381,4.4,94.593,59,0,0.0
+Arkansas,Shallow,54,1.903,2.38,57.463,54,0,0.0
+south of Tonga,Shallow,53,4.713,5.4,343.151,53,0,0.0
+southeast of the Loyalty Islands,Shallow,53,4.704,6.3,342.528,53,0,0.0
+Banda Sea,Intermediate,52,4.417,5.1,301.5,52,0,0.0
+Indonesia,Deep,52,4.433,6.5,305.038,52,0,0.0
+New Zealand,Intermediate,52,4.496,6.1,314.288,52,0,0.0
+Tajikistan,Intermediate,52,4.327,5.4,289.692,52,0,0.0
+Nicaragua,Shallow,50,4.386,5.4,297.16,50,0,0.0
+El Salvador,Shallow,49,4.359,5.3,293.878,49,0,0.0
+central Mid-Atlantic Ridge,Shallow,49,4.869,6.8,370.02,49,1,2.0408
+Japan region,Deep,48,4.423,6.5,304.5,48,1,2.0833
+western Indian-Antarctic Ridge,Shallow,47,4.666,6.0,338.787,47,0,0.0
+Mexico,Intermediate,43,4.416,6.8,305.512,43,1,2.3256
+southern East Pacific Rise,Shallow,43,4.87,6.6,368.86,43,0,0.0
+Arizona,Shallow,42,1.817,3.7,55.738,42,0,0.0
+Japan region,Intermediate,41,4.432,5.2,303.415,41,0,0.0
+Pacific-Antarctic Ridge,Shallow,41,4.793,6.0,356.098,41,0,0.0
+Venezuela,Shallow,41,4.544,7.5,407.366,41,0,0.0
+Balleny Islands region,Shallow,40,4.995,5.9,387.35,40,0,0.0
+Southwest Indian Ridge,Shallow,40,4.618,5.1,328.875,40,0,0.0
+Timor Leste,Deep,40,4.33,5.9,289.775,40,0,0.0
+Anguilla,Shallow,39,3.807,5.2,226.308,39,0,0.0
+Costa Rica,Shallow,39,4.438,5.7,311.641,39,0,0.0
+Italy,Shallow,39,4.262,5.7,286.051,39,0,0.0
+Timor Leste,Shallow,39,4.587,6.0,325.949,39,0,0.0
+U.S. Virgin Islands,Intermediate,39,3.375,4.04,176.821,39,0,0.0
+Tanzania,Shallow,38,4.505,5.3,314.053,38,0,0.0
+Kuril Islands,Shallow,36,4.547,5.8,320.111,36,0,0.0
+West Chile Rise,Shallow,36,4.603,5.4,327.444,36,0,0.0
+Carlsberg Ridge,Shallow,35,4.603,5.5,327.657,35,0,0.0
+southeast Indian Ridge,Shallow,34,4.753,6.0,351.235,34,0,0.0
+North Carolina,Shallow,33,1.983,2.65,75.0,33,0,0.0
+Argentina,Shallow,32,4.516,5.7,318.031,32,0,0.0
+Burma (Myanmar),Shallow,32,4.509,5.8,317.156,32,0,0.0
+Kuril Islands,Intermediate,32,4.347,5.1,291.594,32,0,0.0
+Afghanistan,Shallow,31,4.361,5.3,305.226,31,0,0.0
+South Carolina,Shallow,31,2.051,3.0,120.645,31,0,0.0
+Tajikistan,Shallow,31,4.481,5.2,310.323,31,0,0.0
+southeast of Easter Island,Shallow,29,4.886,6.4,371.207,29,0,0.0
+India,Intermediate,28,4.4,5.0,299.143,28,0,0.0
+Japan,Deep,28,4.275,6.0,284.464,28,0,0.0
+Kermadec Islands region,Deep,28,4.418,5.0,301.75,28,0,0.0
+Northern Mariana Islands,Shallow,28,4.461,5.0,307.429,28,0,0.0
+off the coast of Oregon,Shallow,28,3.971,6.0,251.071,28,2,7.1429
+Maine,Shallow,27,1.659,2.3,44.556,27,0,0.0
+New York,Shallow,27,1.744,2.8,66.148,27,0,0.0
+Iceland,Shallow,26,4.446,5.4,306.462,26,0,0.0
+Yemen,Shallow,26,4.615,5.3,329.538,26,0,0.0
+Australia,Shallow,25,4.164,5.5,292.36,25,0,0.0
+Burma (Myanmar),Intermediate,25,4.42,5.1,301.68,25,0,0.0
+Kermadec Islands region,Intermediate,25,4.488,5.3,311.84,25,0,0.0
+Micronesia,Shallow,25,4.652,5.9,335.56,25,0,0.0
+Ecuador,Shallow,23,4.496,5.1,312.739,23,0,0.0
+Fiji,Shallow,23,4.683,5.7,339.087,23,0,0.0
+Mariana Islands region,Shallow,23,4.5,4.9,312.435,23,0,0.0
+Portugal,Shallow,23,4.548,5.3,321.0,23,0,0.0
+Wallis and Futuna,Deep,23,4.3,5.4,285.783,23,0,0.0
+Ecuador,Intermediate,22,4.45,5.5,307.545,22,0,0.0
+Ethiopia,Shallow,22,4.418,4.7,300.864,22,0,0.0
+NV,Shallow,22,1.856,2.86,56.273,22,0,0.0
+Nicaragua,Intermediate,22,4.532,5.5,318.455,22,0,0.0
+Northern Mariana Islands,Deep,22,4.073,4.9,257.0,22,0,0.0
+off the coast of Washington,Shallow,21,3.2,4.2,160.619,21,0,0.0
+south of the Fiji Islands,Intermediate,21,4.681,5.5,338.905,21,0,0.0
+Bolivia,Intermediate,20,4.325,4.6,288.15,20,0,0.0
+Guatemala,Intermediate,20,4.445,5.0,306.9,20,0,0.0
+Kyrgyzstan,Shallow,20,4.33,5.2,290.3,20,0,0.0
+Svalbard and Jan Mayen,Shallow,20,4.31,5.0,287.05,20,0,0.0
+west of Macquarie Island,Shallow,20,4.825,5.6,361.4,20,0,0.0
+Scotia Sea,Shallow,19,4.779,6.2,355.263,19,0,0.0
+Somalia,Shallow,19,4.553,5.9,321.316,19,0,0.0
+central East Pacific Rise,Shallow,19,4.716,5.7,344.684,19,0,0.0
+Kansas,Shallow,18,2.482,3.5,102.278,18,0,0.0
+Philippines,Deep,18,4.328,5.3,289.667,18,0,0.0
+western Xizang,Shallow,18,4.4,4.9,298.722,18,0,0.0
+south of Africa,Shallow,17,4.735,5.7,347.294,17,0,0.0
+south of the Kermadec Islands,Intermediate,17,4.518,6.3,318.059,17,0,0.0
+Mauritius,Shallow,16,4.581,5.1,324.25,16,0,0.0
+Owen Fracture Zone region,Shallow,16,4.481,5.2,310.0,16,0,0.0
+Prince Edward Islands region,Shallow,16,4.906,5.7,373.063,16,0,0.0
+Russia,Deep,16,4.394,5.7,301.625,16,0,0.0
+Azerbaijan,Shallow,15,4.5,5.6,314.333,15,0,0.0
+Papua New Guinea,Deep,15,4.333,4.7,289.667,15,0,0.0
+Vanuatu,Deep,15,4.373,5.0,295.533,15,0,0.0
+Wallis and Futuna,Shallow,15,4.787,5.7,355.2,15,0,0.0
+El Salvador,Intermediate,14,4.407,5.5,301.714,14,0,0.0
+Georgia,Shallow,14,2.367,4.1,94.0,14,0,0.0
+north of Ascension Island,Shallow,14,4.893,5.6,370.0,14,0,0.0
+off the coast of Central America,Shallow,14,4.593,5.0,325.857,14,0,0.0
+Cuba,Shallow,13,4.685,6.1,390.385,13,0,0.0
+Drake Passage,Shallow,13,4.754,5.3,348.846,13,0,0.0
+Easter Island region,Shallow,13,4.8,5.8,357.231,13,0,0.0
+Guadeloupe,Shallow,12,4.367,4.6,293.833,12,0,0.0
+Saint Helena,Shallow,12,4.908,5.5,372.083,12,0,0.0
+South Atlantic Ocean,Shallow,12,4.742,5.2,347.083,12,0,0.0
+Vanuatu region,Deep,12,4.558,6.5,325.5,12,1,8.3333
+Vietnam,Shallow,12,4.292,4.5,283.583,12,0,0.0
+south of the Fiji Islands,Shallow,12,4.708,5.3,343.0,12,0,0.0
+Chagos Archipelago region,Shallow,11,4.591,5.3,326.545,11,0,0.0
+Nepal,Shallow,11,4.3,4.9,286.182,11,0,0.0
+Ohio,Shallow,11,2.3,2.9,102.636,11,0,0.0
+Samoa,Shallow,11,4.718,5.3,344.182,11,0,0.0
+Spain,Shallow,11,4.091,5.0,299.091,11,0,0.0
+north of Svalbard,Shallow,11,4.436,5.4,304.364,11,0,0.0
+southeast of the Loyalty Islands,Intermediate,11,4.591,5.0,325.182,11,0,0.0
+Albania,Shallow,10,4.18,4.6,272.2,10,0,0.0
+Greece,Intermediate,10,4.26,4.6,279.4,10,0,0.0
+Iraq,Shallow,10,4.17,4.4,267.9,10,0,0.0
+Mariana Islands region,Intermediate,10,4.22,4.5,274.2,10,0,0.0
+Mauritius - Reunion region,Shallow,10,4.74,6.4,352.1,10,0,0.0
+New Jersey,Shallow,10,1.44,2.4,47.9,10,0,0.0
+Poland,Shallow,10,3.95,4.9,250.4,10,0,0.0
+South Indian Ocean,Shallow,10,4.52,4.9,315.0,10,0,0.0
+south of Panama,Shallow,10,4.72,5.4,345.0,10,0,0.0
+Ascension Island region,Shallow,9,4.878,5.4,367.222,9,0,0.0
+Bolivia,Deep,9,4.444,5.3,306.0,9,0,0.0
+Kazakhstan,Shallow,9,4.333,4.7,292.556,9,0,0.0
+Taiwan,Intermediate,9,4.589,5.8,331.778,9,0,0.0
+east of the Kuril Islands,Shallow,9,4.511,4.9,314.0,9,0,0.0
+Galapagos Triple Junction region,Shallow,8,4.725,5.2,345.75,8,0,0.0
+Greenland Sea,Shallow,8,4.4,4.7,298.125,8,0,0.0
+India region,Shallow,8,4.438,4.9,304.0,8,0,0.0
+Italy,Intermediate,8,4.6,6.2,335.375,8,0,0.0
+Kentucky,Shallow,8,2.336,3.09,108.0,8,0,0.0
+Mariana Islands region,Deep,8,4.375,5.0,295.75,8,0,0.0
+Nebraska,Shallow,8,2.775,4.1,194.125,8,0,0.0
+South Shetland Islands,Shallow,8,4.988,6.5,389.125,8,0,0.0
+Venezuela,Intermediate,8,4.525,4.8,316.375,8,0,0.0
+Connecticut,Shallow,7,1.743,2.2,55.571,7,0,0.0
+D'Entrecasteaux Islands region,Shallow,7,4.571,5.5,324.857,7,0,0.0
+Gulf of Alaska,Shallow,7,2.671,3.0,110.286,7,0,0.0
+Macquarie Island region,Shallow,7,4.429,4.9,302.571,7,0,0.0
+Mongolia,Shallow,7,4.571,5.5,325.143,7,0,0.0
+Vanuatu region,Shallow,7,4.857,5.6,365.429,7,0,0.0
+west of the Galapagos Islands,Shallow,7,4.514,5.0,314.429,7,0,0.0
+Alabama,Shallow,6,2.277,2.53,80.5,6,0,0.0
+Argentina,Deep,6,4.617,5.6,331.0,6,0,0.0
+Bouvet Island region,Shallow,6,5.067,5.9,398.667,6,0,0.0
+Honduras,Shallow,6,4.433,5.2,313.167,6,0,0.0
+Illinois,Shallow,6,2.8,3.8,271.5,6,0,0.0
+New Hampshire,Shallow,6,1.783,2.5,91.333,6,0,0.0
+North Atlantic Ocean,Shallow,6,4.517,4.8,314.5,6,0,0.0
+Revilla Gigedo Islands region,Shallow,6,4.567,5.7,328.0,6,0,0.0
+Turkmenistan,Shallow,6,4.6,5.1,327.333,6,0,0.0
+northern East Pacific Rise,Shallow,6,4.5,5.0,312.5,6,0,0.0
+south of the Aleutian Islands,Shallow,6,2.983,3.2,137.667,6,0,0.0
+Cayman Islands,Shallow,5,4.48,5.1,314.8,5,0,0.0
+Indian Ocean Triple Junction,Shallow,5,4.5,4.9,312.4,5,0,0.0
+Jamaica,Shallow,5,4.12,5.0,271.6,5,0,0.0
+Morocco,Shallow,5,4.22,4.7,275.0,5,0,0.0
+Oman,Shallow,5,4.42,4.5,300.8,5,0,0.0
+Romania,Intermediate,5,4.66,5.3,375.0,5,0,0.0
+Tristan da Cunha region,Shallow,5,5.22,5.6,420.6,5,0,0.0
+Ukraine,Shallow,5,4.28,4.8,283.8,5,0,0.0
+Virginia,Shallow,5,2.174,2.4,78.0,5,0,0.0
+east of the South Sandwich Islands,Shallow,5,4.82,5.5,360.6,5,0,0.0
+south of Alaska,Shallow,5,3.48,4.3,191.0,5,0,0.0
+southwest of Africa,Shallow,5,4.54,4.8,317.8,5,0,0.0
+Bhutan,Shallow,4,4.725,5.6,361.25,4,0,0.0
+Democratic Republic of the Congo,Shallow,4,4.475,5.0,309.5,4,0,0.0
+Federated States of Micronesia,Shallow,4,4.925,5.2,373.75,4,0,0.0
+Fiji region,Shallow,4,4.675,5.2,338.0,4,0,0.0
+Iceland region,Shallow,4,4.3,4.8,285.75,4,0,0.0
+Saint Eustatius and Saba,Intermediate,4,4.115,4.3,261.25,4,0,0.0
+Sea of Okhotsk,Deep,4,4.35,4.8,293.0,4,0,0.0
+east of the North Island of New Zealand,Shallow,4,4.475,4.6,308.75,4,0,0.0
+off the coast of Ecuador,Shallow,4,4.875,5.4,368.75,4,0,0.0
+Antarctica,Shallow,3,4.567,4.9,321.667,3,0,0.0
+Austria,Shallow,3,3.633,4.2,208.667,3,0,0.0
+Bosnia and Herzegovina,Shallow,3,4.167,4.3,269.0,3,0,0.0
+Croatia,Shallow,3,4.067,4.4,256.0,3,0,0.0
+Ecuador region,Shallow,3,4.533,4.9,317.0,3,0,0.0
+Haiti,Shallow,3,4.233,4.3,275.333,3,0,0.0
+Italy,Deep,3,5.0,6.0,394.667,3,0,0.0
+Laos,Shallow,3,4.467,5.1,310.333,3,0,0.0
+Lebanon,Shallow,3,4.133,4.3,263.667,3,0,0.0
+Libya,Shallow,3,4.167,4.3,267.0,3,0,0.0
+Madagascar,Shallow,3,4.767,4.9,350.333,3,0,0.0
+Malaysia,Shallow,3,4.833,5.0,360.667,3,0,0.0
+Maryland,Shallow,3,2.067,2.4,246.667,3,0,0.0
+Mozambique,Shallow,3,4.533,4.8,317.0,3,0,0.0
+New Caledonia,Intermediate,3,4.5,4.6,312.0,3,0,0.0
+New Zealand region,Shallow,3,5.3,6.0,436.0,3,0,0.0
+Norway,Shallow,3,4.133,4.5,268.667,3,0,0.0
+Norwegian Sea,Shallow,3,4.567,5.0,322.333,3,0,0.0
+Palau,Shallow,3,4.533,4.8,317.667,3,0,0.0
+Saint Eustatius and Saba,Shallow,3,3.203,3.36,158.333,3,0,0.0
+South Georgia Island region,Shallow,3,4.833,5.3,361.333,3,0,0.0
+Sudan,Shallow,3,4.533,4.8,316.667,3,0,0.0
+Turkey,Intermediate,3,4.2,4.4,272.0,3,0,0.0
+Uganda,Shallow,3,4.367,4.5,297.0,3,0,0.0
+Uzbekistan,Shallow,3,4.433,4.9,305.0,3,0,0.0
+northwest of the Kuril Islands,Deep,3,4.567,5.1,323.0,3,0,0.0
+off the east coast of the North Island of New Zealand,Shallow,3,4.533,4.9,317.333,3,0,0.0
+Algeria,Shallow,2,4.65,4.7,333.5,2,0,0.0
+Antarctic Peninsula,Shallow,2,4.65,4.7,333.0,2,0,0.0
+Antigua and Barbuda,Shallow,2,5.2,6.0,470.0,2,0,0.0
+Bangladesh,Shallow,2,4.7,5.0,546.0,2,0,0.0
+Barbados,Shallow,2,5.05,5.6,402.5,2,0,0.0
+Costa Rica,Intermediate,2,4.6,5.0,345.5,2,0,0.0
+Djibouti,Shallow,2,4.05,4.4,254.5,2,0,0.0
+Greenland,Shallow,2,4.25,4.5,279.0,2,0,0.0
+Martinique,Intermediate,2,4.25,4.4,278.5,2,0,0.0
+Martinique,Shallow,2,4.8,5.1,366.5,2,0,0.0
+Mississippi,Shallow,2,2.545,3.4,121.5,2,0,0.0
+Mozambique Channel,Shallow,2,4.4,4.5,298.0,2,0,0.0
+Namibia,Shallow,2,4.95,5.0,377.5,2,0,0.0
+New Zealand,Deep,2,4.25,4.3,277.5,2,0,0.0
+Pakistan,Intermediate,2,4.25,4.4,278.5,2,0,0.0
+Romania,Shallow,2,4.15,4.2,265.0,2,0,0.0
+Russia region,Shallow,2,4.2,4.3,271.5,2,0,0.0
+South Africa,Shallow,2,3.9,4.2,235.5,2,0,0.0
+Southern Alaska,Intermediate,2,2.15,2.2,71.0,2,0,0.0
+Syria,Shallow,2,4.25,4.4,278.5,2,0,0.0
+Tunisia,Shallow,2,4.3,4.4,284.5,2,0,0.0
+United Kingdom,Shallow,2,2.95,3.5,139.0,2,0,0.0
+Vermont,Shallow,2,1.55,1.7,37.0,2,0,0.0
+West Virginia,Shallow,2,2.41,2.48,89.5,2,0,0.0
+Western Australia,Shallow,2,4.3,4.6,286.0,2,0,0.0
+east central Pacific Ocean,Shallow,2,5.15,5.6,411.0,2,0,0.0
+east of Severnaya Zemlya,Shallow,2,4.4,4.6,298.5,2,0,0.0
+north of Macquarie Island,Shallow,2,4.45,4.5,305.0,2,0,0.0
+off the west coast of northern Sumatra,Shallow,2,4.6,5.1,329.5,2,0,0.0
+Alaska,Deep,1,2.4,2.4,89.0,1,0,0.0
+Angola,Shallow,1,4.4,4.4,298.0,1,0,0.0
+Anguilla,Intermediate,1,3.97,3.97,242.0,1,0,0.0
+Arabian Sea,Shallow,1,4.4,4.4,298.0,1,0,0.0
+Arafura Sea,Shallow,1,4.9,4.9,369.0,1,0,0.0
+Arctic Ocean,Shallow,1,4.0,4.0,246.0,1,0,0.0
+Banda Sea,Deep,1,4.6,4.6,326.0,1,0,0.0
+Beaufort Sea,Shallow,1,4.1,4.1,259.0,1,0,0.0
+Bolivia,Shallow,1,4.4,4.4,298.0,1,0,0.0
+Brazil,Shallow,1,4.4,4.4,298.0,1,0,0.0
+Broken Ridge,Shallow,1,4.8,4.8,354.0,1,0,0.0
+Burundi,Shallow,1,4.3,4.3,285.0,1,0,0.0
+California-Nevada border region,Shallow,1,0.49,0.49,4.0,1,0,0.0
+Central Alaska,Shallow,1,1.1,1.1,19.0,1,0,0.0
+Cook Islands region,Shallow,1,4.4,4.4,298.0,1,0,0.0
+Denmark,Shallow,1,3.5,3.5,281.0,1,0,0.0
+Egypt,Shallow,1,5.0,5.0,586.0,1,0,0.0
+Eritrea,Shallow,1,4.3,4.3,284.0,1,0,0.0
+Federated States of Micronesia region,Shallow,1,4.7,4.7,340.0,1,0,0.0
+France,Shallow,1,3.6,3.6,202.0,1,0,0.0
+French Polynesia region,Shallow,1,4.8,4.8,354.0,1,0,0.0
+Gabon,Shallow,1,4.2,4.2,271.0,1,0,0.0
+Guadeloupe,Intermediate,1,4.4,4.4,298.0,1,0,0.0
+Guinea,Shallow,1,4.7,4.7,340.0,1,0,0.0
+Gulf of America,Shallow,1,3.9,3.9,235.0,1,0,0.0
+Guyana,Shallow,1,4.5,4.5,312.0,1,0,0.0
+Hawaii,Intermediate,1,2.51,2.51,97.0,1,0,0.0
+Iran,Intermediate,1,4.2,4.2,271.0,1,0,0.0
+Israel,Shallow,1,4.1,4.1,262.0,1,0,0.0
+Japan Earthquake,Shallow,1,6.8,6.8,723.0,1,0,0.0
+Jordan,Shallow,1,4.2,4.2,273.0,1,0,0.0
+Kosovo,Shallow,1,4.5,4.5,325.0,1,0,0.0
+Kuwait,Shallow,1,4.2,4.2,272.0,1,0,0.0
+Louisiana Earthquake,Shallow,1,4.9,4.9,889.0,1,0,0.0
+Malawi,Shallow,1,4.4,4.4,298.0,1,0,0.0
+Malaysia,Deep,1,7.1,7.1,791.0,1,1,100.0
+Massachusetts,Shallow,1,1.8,1.8,52.0,1,0,0.0
+Mayotte,Shallow,1,4.5,4.5,312.0,1,0,0.0
+Michigan,Shallow,1,2.7,2.7,197.0,1,0,0.0
+Micronesia,Intermediate,1,4.2,4.2,271.0,1,0,0.0
+Morocco,Intermediate,1,4.4,4.4,299.0,1,0,0.0
+North Dakota,Shallow,1,2.6,2.6,104.0,1,0,0.0
+North Indian Ocean,Shallow,1,4.7,4.7,340.0,1,0,0.0
+North Pacific Ocean,Shallow,1,4.9,4.9,369.0,1,0,0.0
+OR,Shallow,1,2.71,2.71,113.0,1,0,0.0
+Pennsylvania,Shallow,1,1.6,1.6,39.0,1,0,0.0
+Peru,Deep,1,4.3,4.3,284.0,1,0,0.0
+Pitcairn Islands region,Shallow,1,4.9,4.9,369.0,1,0,0.0
+Puerto Rico region,Shallow,1,1.9,1.9,56.0,1,0,0.0
+Saint Kitts and Nevis,Intermediate,1,4.7,4.7,340.0,1,0,0.0
+Saint Lucia,Shallow,1,4.4,4.4,298.0,1,0,0.0
+Saint Pierre and Miquelon,Shallow,1,4.2,4.2,271.0,1,0,0.0
+Santa Cruz Islands region,Deep,1,4.1,4.1,259.0,1,0,0.0
+Santa Cruz Islands region,Shallow,1,4.6,4.6,326.0,1,0,0.0
+Saudi Arabia,Shallow,1,4.0,4.0,246.0,1,0,0.0
+Serbia,Shallow,1,4.0,4.0,258.0,1,0,0.0
+Slovakia,Shallow,1,3.9,3.9,289.0,1,0,0.0
+Socotra region,Shallow,1,4.5,4.5,312.0,1,0,0.0
+South Dakota,Shallow,1,2.7,2.7,112.0,1,0,0.0
+South Pacific Ocean,Shallow,1,4.7,4.7,340.0,1,0,0.0
+Spain,Intermediate,1,4.5,4.5,315.0,1,0,0.0
+Svalbard region,Shallow,1,4.1,4.1,259.0,1,0,0.0
+Switzerland,Shallow,1,3.7,3.7,214.0,1,0,0.0
+Taiwan Earthquake,Shallow,1,6.0,6.0,600.0,1,0,0.0
+Thailand,Shallow,1,4.0,4.0,246.0,1,0,0.0
+Tonga region,Shallow,1,4.9,4.9,369.0,1,0,0.0
+Trinidad and Tobago,Intermediate,1,5.2,5.2,422.0,1,0,0.0
+Trinidad and Tobago,Shallow,1,4.6,4.6,326.0,1,0,0.0
+Washington,Intermediate,1,1.3,1.3,26.0,1,0,0.0
+Xizang-Qinghai border region,Shallow,1,4.1,4.1,259.0,1,0,0.0
+Zambia,Shallow,1,4.1,4.1,259.0,1,0,0.0
+east of the Philippine Islands,Shallow,1,4.4,4.4,298.0,1,0,0.0
+north of Franz Josef Land,Shallow,1,5.0,5.0,385.0,1,0,0.0
+north of Severnaya Zemlya,Shallow,1,4.2,4.2,271.0,1,0,0.0
+northern Alaska,Shallow,1,1.5,1.5,35.0,1,0,0.0
+off the coast of Southeastern Alaska,Shallow,1,2.9,2.9,129.0,1,0,0.0
+south of Australia,Shallow,1,4.6,4.6,326.0,1,0,0.0
+south of the Kermadec Islands,Deep,1,5.2,5.2,416.0,1,0,0.0
+southeast central Pacific Ocean,Shallow,1,4.8,4.8,354.0,1,0,0.0
+southern Texas,Shallow,1,1.9,1.9,56.0,1,0,0.0
