@@ -1,0 +1,11 @@
+event_id,event_time_utc,place,magnitude,depth_km,depth_category,significance,tsunami
+us6000tkt2,2026-08-14 21:58:21.561,"66 km NNW of Ende, Indonesia",7.8,10.0,Shallow,1059,0
+us6000slss,2026-04-01 22:48:13.063,"129 km ESE of Bitung, Indonesia",7.4,35.0,Shallow,897,0
+us6000tkyk,2026-08-15 10:54:51.798,"9 km WNW of Pematangsiantar, Indonesia",6.9,175.0,Intermediate,751,0
+us7000st95,2026-06-16 03:27:44.276,"40 km SE of Palu, Indonesia",6.7,11.0,Shallow,699,0
+us7000tymu,2026-11-16 21:11:20.406,"144 km WSW of Tual, Indonesia",6.6,68.0,Shallow,674,0
+us7000tgrk,2026-09-11 21:23:55.838,"121 km NNE of Teluknaga, Indonesia",6.5,372.0,Deep,657,0
+us6000slwy,2026-04-02 03:23:52.561,"109 km WNW of Ternate, Indonesia",6.3,28.0,Shallow,611,0
+us6000sxqf,2026-05-14 17:53:13.718,"268 km WSW of Tual, Indonesia",6.2,137.0,Intermediate,596,0
+us6000t9r5,2026-07-03 02:31:27.674,"61 km W of Tobelo, Indonesia",6.2,107.0,Intermediate,594,0
+us7000s1ln,2026-03-03 04:56:45.857,"62 km SE of Sinabang, Indonesia",6.2,18.0,Shallow,592,0
