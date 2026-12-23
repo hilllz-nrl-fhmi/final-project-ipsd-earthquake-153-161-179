@@ -1,0 +1,1 @@
+"""Akses baca data QuakeScope."""
