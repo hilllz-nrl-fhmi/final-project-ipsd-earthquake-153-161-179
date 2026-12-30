@@ -16,6 +16,14 @@ from src.utils.formatters import format_decimal
 
 _A = "qs_compare_a"
 _B = "qs_compare_b"
+_DRAFT = "qs_compare_draft"
+_APPLIED = "qs_compare_applied"
+_WIDGETS = {
+    "start_a": "qs_compare_widget_start_a",
+    "end_a": "qs_compare_widget_end_a",
+    "start_b": "qs_compare_widget_start_b",
+    "end_b": "qs_compare_widget_end_b",
+}
 
 
 def _defaults(first, last):
@@ -53,8 +61,13 @@ def _summary(a, b, dates_a, dates_b):
     total_a, total_b = a["total_events"], b["total_events"]
     if total_a is not None and total_b is not None:
         delta = total_b - total_a
-        direction = "lebih banyak" if delta > 0 else "lebih sedikit" if delta < 0 else "sama banyak"
-        lines.append(f"Periode B mencatat **{format_number(abs(delta))}** kejadian {direction} dibanding Periode A.")
+        if delta == 0:
+            lines.append(
+                f"Periode A dan Periode B mencatat jumlah kejadian yang sama, yaitu **{format_number(total_a)}** kejadian."
+            )
+        else:
+            direction = "lebih banyak" if delta > 0 else "lebih sedikit"
+            lines.append(f"Periode B mencatat **{format_number(abs(delta))}** kejadian {direction} dibanding Periode A.")
     rate_a, rate_b = a["avg_events_per_day"], b["avg_events_per_day"]
     if rate_a is not None and rate_b is not None:
         lines.append(f"Rata-rata kejadian per hari kalender: **{_fmt(rate_a)}** pada A dan **{_fmt(rate_b)}** pada B.")
@@ -76,27 +89,44 @@ def render(filters: dict) -> None:
     st.info("Tanggal pada halaman ini menggantikan tanggal global khusus untuk perbandingan. Filter global lainnya tetap digunakan.")
     defaults = _defaults(first, last)
     st.caption(f"Rentang data tersedia: {first:%d/%m/%Y} sampai {last:%d/%m/%Y} UTC. Periode satu hari didukung.")
+    default_period = dict(zip(_WIDGETS, defaults))
+    st.session_state.setdefault(_DRAFT, default_period.copy())
+    for name, key in _WIDGETS.items():
+        if key not in st.session_state:
+            st.session_state[key] = st.session_state[_DRAFT].get(name, default_period[name])
     with st.container():
         cols = st.columns(2)
         with cols[0], panel("compare-a", "Periode A", "looks_one"):
-            start_a = st.date_input("Tanggal awal A (UTC)", defaults[0], min_value=first, max_value=last, format="DD/MM/YYYY", key="qs_compare_start_a")
-            end_a = st.date_input("Tanggal akhir A (UTC)", defaults[1], min_value=first, max_value=last, format="DD/MM/YYYY", key="qs_compare_end_a")
+            start_a = st.date_input("Tanggal awal A (UTC)", min_value=first, max_value=last, format="DD/MM/YYYY", key=_WIDGETS["start_a"])
+            end_a = st.date_input("Tanggal akhir A (UTC)", min_value=first, max_value=last, format="DD/MM/YYYY", key=_WIDGETS["end_a"])
         with cols[1], panel("compare-b", "Periode B", "looks_two"):
-            start_b = st.date_input("Tanggal awal B (UTC)", defaults[2], min_value=first, max_value=last, format="DD/MM/YYYY", key="qs_compare_start_b")
-            end_b = st.date_input("Tanggal akhir B (UTC)", defaults[3], min_value=first, max_value=last, format="DD/MM/YYYY", key="qs_compare_end_b")
+            start_b = st.date_input("Tanggal awal B (UTC)", min_value=first, max_value=last, format="DD/MM/YYYY", key=_WIDGETS["start_b"])
+            end_b = st.date_input("Tanggal akhir B (UTC)", min_value=first, max_value=last, format="DD/MM/YYYY", key=_WIDGETS["end_b"])
+    st.session_state[_DRAFT] = {
+        "start_a": start_a, "end_a": end_a, "start_b": start_b, "end_b": end_b,
+    }
     run, reset = st.columns(2)
     if reset.button("Reset Perbandingan", key="qs_compare_reset"):
-        for key in ("qs_compare_start_a", "qs_compare_end_a", "qs_compare_start_b", "qs_compare_end_b", "qs_compare_ready"):
+        for key in (*_WIDGETS.values(), _DRAFT, _APPLIED, "qs_compare_ready"):
             st.session_state.pop(key, None)
         st.rerun()
     if run.button("Bandingkan Periode", type="primary", key="qs_compare_run"):
         if start_a > end_a or start_b > end_b:
             st.error("Tanggal awal harus sama dengan atau sebelum tanggal akhir.")
             return
+        st.session_state[_APPLIED] = {
+            "start_a": start_a, "end_a": end_a, "start_b": start_b, "end_b": end_b,
+        }
         st.session_state["qs_compare_ready"] = True
     if not st.session_state.get("qs_compare_ready"):
         st.caption("Pilih rentang lalu tekan Bandingkan Periode untuk memuat agregat.")
         return
+    applied = st.session_state.get(_APPLIED)
+    if not applied:
+        st.caption("Pilih rentang lalu tekan Bandingkan Periode untuk memuat agregat.")
+        return
+    start_a, end_a = applied["start_a"], applied["end_a"]
+    start_b, end_b = applied["start_b"], applied["end_b"]
     if start_a > end_a or start_b > end_b:
         st.error("Tanggal awal harus sama dengan atau sebelum tanggal akhir.")
         return

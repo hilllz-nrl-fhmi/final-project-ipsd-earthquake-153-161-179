@@ -12,6 +12,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from src.database import queries
+from src.views.comparison import _summary
 
 OPTIONS = {"min_date": date(2025, 1, 1), "max_date": date(2025, 1, 10),
            "min_magnitude": 0., "max_magnitude": 8., "min_depth": 0., "max_depth": 700.,
@@ -73,6 +74,87 @@ def test_compare_reset_and_csv(app):
     assert any(x.label == "Unduh tabel CSV" for x in app.get("download_button"))
     next(x for x in app.button if x.label == "Reset Perbandingan").click().run()
     assert not app.exception
+
+
+def test_comparison_draft_dates_survive_navigation(app, monkeypatch):
+    navigate(app, "comparison")
+    start_a = next(x for x in app.date_input if x.label == "Tanggal awal A (UTC)")
+    start_a.set_value(date(2025, 1, 2)).run()
+    assert app.session_state["qs_compare_draft"]["start_a"] == date(2025, 1, 2)
+    monkeypatch.setattr(queries, "get_overview_metrics", lambda filters: {"filtered_events": 0})
+    navigate(app, "")
+    assert not app.exception and not app.error
+    navigate(app, "comparison")
+    assert not app.exception and not app.error
+    assert next(x for x in app.date_input if x.label == "Tanggal awal A (UTC)").value == date(2025, 1, 2)
+
+
+def test_comparison_uses_only_applied_dates(app, monkeypatch):
+    calls = []
+
+    def overview(filters):
+        calls.append((filters["start_utc"].date(), filters["end_utc"].date()))
+        return {"filtered_events": 0 if filters["start_utc"].day == 1 else 8}
+
+    monkeypatch.setattr(queries, "get_overview_metrics", overview)
+    navigate(app, "comparison")
+    assert not calls
+    next(x for x in app.date_input if x.label == "Tanggal awal A (UTC)").set_value(date(2025, 1, 2)).run()
+    assert not calls
+    next(x for x in app.button if x.label == "Bandingkan Periode").click().run()
+    applied_calls = calls[-2:]
+    assert applied_calls == [(date(2025, 1, 2), date(2025, 1, 6)),
+                             (date(2025, 1, 6), date(2025, 1, 11))]
+
+    next(x for x in app.date_input if x.label == "Tanggal awal A (UTC)").set_value(date(2025, 1, 3)).run()
+    assert calls[-2:] == applied_calls
+    monkeypatch.setattr(queries, "get_overview_metrics", lambda filters: {"filtered_events": 0})
+    navigate(app, "")
+    assert not app.exception and not app.error
+    monkeypatch.setattr(queries, "get_overview_metrics", overview)
+    navigate(app, "comparison")
+    assert not app.exception and not app.error
+    assert calls[-2:] == applied_calls
+    assert app.session_state["qs_compare_applied"]["start_a"] == date(2025, 1, 2)
+    assert app.session_state["qs_compare_draft"]["start_a"] == date(2025, 1, 3)
+
+
+def test_comparison_reset_restores_defaults_and_hides_results(app):
+    navigate(app, "comparison")
+    next(x for x in app.date_input if x.label == "Tanggal awal A (UTC)").set_value(date(2025, 1, 2)).run()
+    next(x for x in app.button if x.label == "Bandingkan Periode").click().run()
+    assert app.dataframe
+    next(x for x in app.button if x.label == "Reset Perbandingan").click().run()
+    assert not app.exception and not app.dataframe
+    assert "qs_compare_applied" not in app.session_state
+    assert "qs_compare_ready" not in app.session_state
+    assert next(x for x in app.date_input if x.label == "Tanggal awal A (UTC)").value == date(2025, 1, 1)
+
+
+def _summary_data(total):
+    return {"total_events": total, "avg_events_per_day": 2.0,
+            "avg_magnitude": 2.5, "avg_depth_km": 12.0}
+
+
+def test_summary_equal_event_count():
+    text = _summary(_summary_data(8), _summary_data(8),
+                    (date(2025, 1, 1), date(2025, 1, 2)),
+                    (date(2025, 1, 3), date(2025, 1, 4)))
+    assert "Periode A dan Periode B mencatat jumlah kejadian yang sama, yaitu **8** kejadian." in text
+
+
+def test_summary_increased_event_count():
+    text = _summary(_summary_data(8), _summary_data(11),
+                    (date(2025, 1, 1), date(2025, 1, 2)),
+                    (date(2025, 1, 3), date(2025, 1, 4)))
+    assert "Periode B mencatat **3** kejadian lebih banyak dibanding Periode A." in text
+
+
+def test_summary_decreased_event_count():
+    text = _summary(_summary_data(8), _summary_data(5),
+                    (date(2025, 1, 1), date(2025, 1, 2)),
+                    (date(2025, 1, 3), date(2025, 1, 4)))
+    assert "Periode B mencatat **3** kejadian lebih sedikit dibanding Periode A." in text
 
 
 def test_empty_result(app, monkeypatch):
