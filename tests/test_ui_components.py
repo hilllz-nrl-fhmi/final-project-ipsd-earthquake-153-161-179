@@ -240,7 +240,8 @@ def test_overview_and_monthly_switch(backend):
     at = app()
     assert_ok(at)
     assert [link.label for link in at.page_link] == [
-        "Overview", "Earthquake Analytics", "Geographic Map", "Data Explorer", "Pipeline Monitoring"
+        "Overview", "Earthquake Analytics", "Geographic Map", "Data Explorer",
+        "Pipeline Monitoring", "Earthquake Comparison",
     ]
     assert len(at.metric) == 8 and at.metric[4].value.endswith(" km")
     assert len(at.get("plotly_chart")) == 4 and len(at.get("deck_gl_json_chart")) == 1

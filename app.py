@@ -13,6 +13,7 @@ _PAGES = (
     ("geographic", "Geographic Map", "map"),
     ("explorer", "Data Explorer", "table_view"),
     ("monitoring", "Pipeline Monitoring", "monitor_heart"),
+    ("comparison", "Earthquake Comparison", "compare_arrows"),
 )
 
 
